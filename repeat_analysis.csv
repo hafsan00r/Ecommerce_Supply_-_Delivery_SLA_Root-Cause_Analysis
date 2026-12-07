@@ -1,0 +1,28 @@
+customer_state,total_customers,repeat_customers,repeat_rate_percent,state_name
+AC,77,4,5.19,Acre
+RO,240,11,4.58,Rondônia
+MT,876,31,3.54,Mato Grosso
+RJ,12384,429,3.46,Rio de Janeiro
+GO,1952,66,3.38,Goiás
+SP,40302,1313,3.26,São Paulo
+AL,401,13,3.24,Alagoas
+SE,342,11,3.22,Sergipe
+RS,5277,169,3.2,Rio Grande do Sul
+DF,2075,65,3.13,Distrito Federal
+MG,11259,348,3.09,Minas Gerais
+PR,4882,149,3.05,Paraná
+ES,1964,58,2.95,Espírito Santo
+BA,3277,95,2.9,Bahia
+PB,519,15,2.89,Paraíba
+SC,3534,101,2.86,Santa Catarina
+MS,694,19,2.74,Mato Grosso do Sul
+TO,273,7,2.56,Tocantins
+PA,949,24,2.53,Pará
+PE,1609,40,2.49,Pernambuco
+MA,726,18,2.48,Maranhão
+RN,474,11,2.32,Rio Grande do Norte
+PI,482,11,2.28,Piauí
+RR,45,1,2.22,Roraima
+AM,143,3,2.1,Amazonas
+CE,1313,24,1.83,Ceará
+AP,67,1,1.49,Amapá
